@@ -1,17 +1,18 @@
+<!-- AGYIS: ALLOW-SHRINK -->
 <div align="center">
 
 # Arafat Zahan
-### Principal Systems Architect • Founding Engineer
+### Principal Systems Architect · AI & Full-Stack Engineer · Founding Engineer
 
-[![Website](https://img.shields.io/badge/Website-kuasha.xyz-0284c7?style=flat-square&logo=google-chrome&logoColor=white)](https://kuasha.xyz)
-[![Portfolio](https://img.shields.io/badge/Portfolio-kuasha420.github.io-0f172a?style=flat-square&logo=firefox&logoColor=white)](https://kuasha420.github.io)
+[![Website](https://img.shields.io/badge/Website-kuasha.xyz-1B4DFF?style=flat-square&logo=google-chrome&logoColor=white)](https://kuasha.xyz)
+[![Portfolio](https://img.shields.io/badge/Dossier-kuasha420.github.io-111318?style=flat-square&logo=firefox&logoColor=white)](https://kuasha420.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-arafat--zahan-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arafat-zahan-a03502394/)
-[![CV Monorepo](https://img.shields.io/badge/CV_Suite-kuasha420%2Fcv--monorepo-10b981?style=flat-square&logo=github&logoColor=white)](https://github.com/kuasha420/cv-monorepo)
-[![NPM](https://img.shields.io/badge/NPM-Packages-cb3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/~kuasha420)
+[![CV Monorepo](https://img.shields.io/badge/CV_Suite-kuasha420%2Fcv--monorepo-0F766E?style=flat-square&logo=github&logoColor=white)](https://github.com/kuasha420/cv-monorepo)
+[![NPM](https://img.shields.io/badge/NPM-10k%2B%2Fmo-cb3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/~kuasha420)
 [![Email](https://img.shields.io/badge/Email-kuasha420%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kuasha420@gmail.com)
 
 <p align="center">
-  <em>6+ years of professional engineering experience (building software since 2012) across web platform architecture, distributed media engines, and 0-to-1 operational ventures.</em>
+  <em>6+ years of production software engineering (building since 2012) across AI agent reliability, large-scale web platforms, distributed systems, and 0-to-1 ventures.</em>
 </p>
 
 </div>
@@ -20,84 +21,71 @@
 
 ### Resumes & CVs
 
-Download print-ready vector PDFs or inspect the full source in the [cv-monorepo](https://github.com/kuasha420/cv-monorepo):
+Download print-ready PDFs or read the source in [`cv-monorepo`](https://github.com/kuasha420/cv-monorepo):
 
 | Profile | Focus Area | PDF Download | Source |
 | :--- | :--- | :---: | :---: |
-| **Curriculum Vitae** | Comprehensive Career Dossier (Exact 3 Pages A4) | [Download PDF](https://kuasha420.github.io/assets/pdf/Arafat_Zahan_Curriculum_Vitae.pdf) | [Markdown](https://github.com/kuasha420/cv-monorepo/blob/main/Arafat_Zahan_Curriculum_Vitae.md) |
-| **Systems Architect** | Systems Architecture & Technical Leadership (Exact 2 Pages A4) | [Download PDF](https://kuasha420.github.io/assets/pdf/Arafat_Zahan_Systems_Architect_CV.pdf) | [Markdown](https://github.com/kuasha420/cv-monorepo/blob/main/Arafat_Zahan_Systems_Architect_CV.md) |
-| **Staff Full-Stack** | Web Platform Architecture, Next.js (15/16), Turborepo, tRPC, React Native (Exact 2 Pages A4) | [Download PDF](https://kuasha420.github.io/assets/pdf/Arafat_Zahan_Staff_FullStack_CV.pdf) | [Markdown](https://github.com/kuasha420/cv-monorepo/blob/main/Arafat_Zahan_Staff_FullStack_CV.md) |
-| **Founding Engineer** | 0-to-1 Startup Execution, Physical Operations & Clinical Software (Exact 2 Pages A4) | [Download PDF](https://kuasha420.github.io/assets/pdf/Arafat_Zahan_Founding_Engineer_CV.pdf) | [Markdown](https://github.com/kuasha420/cv-monorepo/blob/main/Arafat_Zahan_Founding_Engineer_CV.md) |
+| **AI & Agentic Systems Engineer** | Deterministic agent harnesses (`agyis-harness`), cost-predictable delegation, and `purrmission` (2 Pages A4) | [Download PDF](https://kuasha420.github.io/assets/pdf/Arafat_Zahan_AI_Engineer_CV.pdf) | [Markdown](https://github.com/kuasha420/cv-monorepo/blob/main/Arafat_Zahan_AI_Engineer_CV.md) |
+| **Principal Systems Architect** | Google Site Kit, Jasper audio daemon, Hosted Jasper SaaS, cleanroom Rust, Linux internals (2 Pages A4) | [Download PDF](https://kuasha420.github.io/assets/pdf/Arafat_Zahan_Systems_Architect_CV.pdf) | [Markdown](https://github.com/kuasha420/cv-monorepo/blob/main/Arafat_Zahan_Systems_Architect_CV.md) |
+| **Staff Full-Stack & Web Platform** | TypeScript, React, Next.js, React Native / Expo, Tauri desktop apps, React Native UI libraries (2 Pages A4) | [Download PDF](https://kuasha420.github.io/assets/pdf/Arafat_Zahan_Staff_FullStack_CV.pdf) | [Markdown](https://github.com/kuasha420/cv-monorepo/blob/main/Arafat_Zahan_Staff_FullStack_CV.md) |
+| **Founding Engineer & Head of Eng** | 0-to-1 execution across an 18-person team, physical clinic launch, clinical software, SaaS (2 Pages A4) | [Download PDF](https://kuasha420.github.io/assets/pdf/Arafat_Zahan_Founding_Engineer_CV.pdf) | [Markdown](https://github.com/kuasha420/cv-monorepo/blob/main/Arafat_Zahan_Founding_Engineer_CV.md) |
+| **Executive 1-Page ATS Resume** | Single-page summary built for rapid executive and recruiter screening (1 Page A4) | [Download PDF](https://kuasha420.github.io/assets/pdf/Arafat_Zahan_Executive_Resume.pdf) | [Markdown](https://github.com/kuasha420/cv-monorepo/blob/main/Arafat_Zahan_Executive_Resume.md) |
+| **Curriculum Vitae (Comprehensive)** | Complete 2012–Present dossier across all systems, 3 Google design docs, instruction, and training (3 Pages A4) | [Download PDF](https://kuasha420.github.io/assets/pdf/Arafat_Zahan_Curriculum_Vitae.pdf) | [Markdown](https://github.com/kuasha420/cv-monorepo/blob/main/Arafat_Zahan_Curriculum_Vitae.md) |
 
 ---
 
 ### Selected Systems & Engineering Work
 
-* **Google Site Kit (`google/site-kit-wp`) — Technical Lead (via 10up):**
-  * Core technical lead partnering directly with Google on Google’s official WordPress plugin active on **3M+ production websites**.
-  * Merged **236 pull requests** in Google's upstream repository across Google Analytics 4, Reader Revenue Manager, AdSense, and Search Console.
-  * Authored **3 Canonical Google Design Documents / Epics**:
-    * *User Input v2* — Approved by Felix Arntz (Google Tech Lead) & Mariya Moeva (Google Lead PM).
-    * *Ad Blocking Recovery (ABR)* — Approved by Google PM & Evan Mattson (Associate Director of Engineering, 10up).
-    * *Existing Tags Simplification (ETS)* — Canonical Google design epic unifying tag detection across WordPress ecosystems.
-  * Instituted the team-wide **"Mid-Point Review"** process officially adopted across 10up's Site Kit workflow to minimize PR churn.
-  * Recipient of the **10up Summit "Uppie" Award** (Reykjavik, Iceland, May 2023) for engineering excellence on Google Site Kit.
+* **Agyis Harness ([`kuasha420/agyis-harness`](https://github.com/kuasha420/agyis-harness)) — Author & Architect:**
+  * Deterministic runtime harness for Google Antigravity™ that keeps autonomous coding agents reliable, observable, and cost-predictable.
+  * Cuts noisy command output by more than half while preserving error traces verbatim, breaks repetitive tool loops, gates completion on passing tests, and replaces a `2.6–4x` custom-agent quota penalty with reusable role playbooks at standard `1x` cost.
 
-* **Jasper Media Platform (`sakibtamim/Jasper`) — Lead Systems Architect:**
-  * Spearheaded architecture and core engineering for a high-resilience Discord media platform and its multi-tenant SaaS evolution.
-  * Architected a resilient distributed audio streaming pipeline utilizing an externalized `yt-dlp` and `FFmpeg` daemon, achieving a **>90% reduction in stream dropouts and 403 throttling**; implemented automated worker failover and concurrency lease coordination across voice channels.
-  * Designed a logically multi-tenant SaaS control plane allowing community Discord servers to self-onboard with zero DevOps. Engineered per-guild concurrency leases, distributed worker sharding, gateway intent isolation, and graceful drain contracts.
-  * Built real-time Next.js web application (`apps/web`) with synchronized seek bars, alongside a typed Plugin SDK and checksum-tracked PostgreSQL migrations.
+* **Google Site Kit (`google/site-kit-wp`) — Technical Lead (via 10up, Aug 2021 – Sep 2024):**
+  * Dedicated technical lead partnering directly with Google on Google's official WordPress plugin active on **3M+ production websites**.
+  * Authored **236 merged pull requests** in Google's upstream repository across Google Analytics 4, Reader Revenue Manager, AdSense, and Search Console.
+  * Authored **3 Canonical Design Documents / Epics**: *User Input v2*, *Ad Blocking Recovery (ABR)*, and *Existing Tags Simplification (ETS)*.
+  * Instituted the team-wide **"Mid-Point Review"** process and won the **10up Summit "Uppie" Award** (Reykjavik, Iceland, May 2023).
 
-* **Motion Mechanics Physiotherapy & Rehabilitation Hub — Co-Founder & Platform Architect:**
-  * Co-founded a physical outpatient rehabilitation clinic on CRP Road in Savar; co-managed commercial lease negotiations, clinic buildout, specialized medical equipment procurement, and clinical team staffing (**18-person multi-disciplinary team** across 3 clinical specialties: Neurology, MSK, and Paediatrics).
-  * **`mm-website` Clinical Platform:** Architected proprietary clinic operations and scheduling platform using Next.js 15, Turborepo, tRPC, Prisma ORM, and PostgreSQL. Built custom GCP re-auth wrappers and automated secrets deployment.
+* **Jasper Media Platform ([`sakibtamim/Jasper`](https://github.com/sakibtamim/Jasper)) — Lead Systems Architect:**
+  * Rebuilt the audio pipeline around an isolated `yt-dlp` and `FFmpeg` daemon, cutting stream dropouts and upstream throttling by **>90%**.
+  * Designed worker coordination, concurrency leases, a real-time Next.js web player with synchronized seek bars, a typed Plugin SDK, and **Hosted Jasper**, a multi-tenant SaaS control plane for zero-DevOps community onboarding.
 
-* **Sunshine Physio Platform (`purrfectsoft/sunshine-physio-webapp`) — Lead Frontend Engineer (Web & Mobile):**
-  * Fully managed client engagement delivered via Purrfect Software Limited. Architecting clinical triage workflows and appointment scheduling across Next.js 16 web and React Native / Expo mobile with bilingual localization (English/Bengali), Vitest unit testing, Storybook component library, and Drizzle ORM persistence.
+* **Purrmission ([`kuasha420/purrmission`](https://github.com/kuasha420/purrmission)) & Pawthy Secrets CLI (`@psl-oss/pawthy`) — Author:**
+  * Discord-based multi-user human-in-the-loop approval gate and encrypted developer secret sync CLI for automated workflows and AI agents.
 
-* **Pawthy Secrets CLI (`@psl-oss/pawthy`) — Author & Maintainer:**
-  * Zero-trust developer secret synchronization CLI adopted across multi-repo engineering workflows.
-  * Hexagonal architecture with typed domain ports, transactional outbox pattern, Fastify REST APIs, and Discord interactive approval webhooks.
+* **Motion Mechanics & Sunshine Physio — Co-Founder & Platform Architect / Lead Frontend:**
+  * Co-founded an outpatient physical rehabilitation clinic on CRP Road in Savar (**18-person cross-disciplinary team** across Neurology, MSK, and Paediatrics) and built its paperless scheduling and patient records platform.
+  * Leading web and mobile engineering for the **Sunshine Physio** bilingual (English/Bengali) clinical triage and booking platform.
 
-* **Agyis Harness (`kuasha420/agyis-harness`) — Author & Maintainer:**
-  * Enterprise extension harness and developer CLI for Google Antigravity™.
-  * Features sub-second test benchmarks (<25s suite across 1,065 hermetic tests), telemetry lifecycle hooks (pre/post tool execution, terminal safety guards, anti-loop breakers, 2KB compactor, anti-drift plan boundary protection), cleanroom specification verification against typed obligation ledgers, and zero-sudo auto-healing runtime matrix.
-
-* **Knot Mesh & Linux Systems (`kuasha420/knot-mesh`):**
-  * Multi-node distributed Linux/Wayland workspace mesh connecting Arch Linux desktop, laptop, and Steam Deck via KRDP virtual monitors, remote PTY execution, and Linda Tuplespace batch coordination under KDE Plasma 6 Wayland.
-  * **Mislty Modem Suite (`kuasha420/mislty`):** Reverse-engineered Linux desktop suite & control daemon for Qualcomm MDM9600 / Aleka UV310 4G LTE UFI modems with PipeWire 8kHz narrowband cellular voice bridge native to baseband hardware, PySide6/Qt6 GUI, and D-Bus IPC.
-  * **Plasma Multiseat KCM (`kuasha420/plasma-multiseat-kcm`):** KDE Plasma 6 Multiseat KCM configuration module in QML, C++, and CMake for workstation multi-seat management and hardware seat assignment.
-
-* **Cleanroom Systems & Autonomous Tooling:**
-  * **Immortal (`project-immortal/immortal`):** Cleanroom reimplementation of Paladins: Champions of the Realm in Rust. High-performance game systems architecture, network protocol reverse engineering, and formal cleanroom obligation ledger verification.
-  * **Purrmission (`kuasha420/purrmission`):** Discord-based multi-user interactive approval gate with HTTP API for automated engineering workflows and agent orchestration.
-  * **Purr Universal App Engine (`kuasha420/purr`):** Smart multi-source package discovery & priority installer for Arch Linux & KDE Plasma (Project Tuki, CSP-IP).
+* **Linux, Rust & Cleanroom Systems:**
+  * **Knot Mesh ([`kuasha420/knot-mesh`](https://github.com/kuasha420/knot-mesh)):** Distributed Arch Linux & KDE Plasma Wayland workspace mesh linking desktop, laptop, and Steam Deck via virtual displays and remote commands.
+  * **Project Immortal ([`project-immortal/immortal`](https://github.com/project-immortal/immortal)):** Cleanroom reimplementation and server emulator for *Paladins: Champions of the Realm* written in Rust.
+  * **MisLTy ([`kuasha420/mislty`](https://github.com/kuasha420/mislty)):** Reverse-engineered Linux desktop suite and daemon for Qualcomm 4G LTE modems with fast mode switching and a PipeWire baseband voice bridge.
+  * **Antigravity Arch ([`kuasha420/antigravity-arch`](https://github.com/kuasha420/antigravity-arch)) & Purr ([`kuasha420/purr`](https://github.com/kuasha420/purr)):** Native Arch Linux packaging and local repository sync for Google Antigravity; unified multi-source Linux app installer.
+  * **JimHa ([`kuasha420/jimha`](https://github.com/kuasha420/jimha)) & Plasma Multiseat KCM ([`kuasha420/plasma-multiseat-kcm`](https://github.com/kuasha420/plasma-multiseat-kcm)):** Toddler-safe sensory playground (Tauri, Svelte, Pixi.js); KDE Plasma multi-seat configuration module in QML and C++.
 
 ---
 
-### Open-Source Packages & System Utilities (~7,000 Monthly npm Downloads)
+### Open-Source Packages (10k+ Monthly npm Downloads)
 
-| Package / Tool | Monthly Usage / Stack | Description |
+| Package / Tool | Registry / Stack | Description |
 | :--- | :--- | :--- |
-| [`react-native-paper-phone-number-input`](https://www.npmjs.com/package/react-native-paper-phone-number-input) | `~4,100 / mo` | International phone number input component with search modal and country flag picker for React Native Paper |
-| [`react-native-paper-toast`](https://www.npmjs.com/package/react-native-paper-toast) | `~2,140 / mo` | Imperative toast notifications component, provider, and custom consumer hook for React Native Paper |
-| [`react-native-paper-alerts`](https://www.npmjs.com/package/react-native-paper-alerts) | `~520 / mo` | Cross-platform imperative alert and confirmation prompt modal dialogs for iOS, Android, and Web |
-| [`mst-persistent-store`](https://www.npmjs.com/package/mst-persistent-store) | `~240 / mo` | Persistent MobX-State-Tree store provider and custom consumer hooks for React & React Native |
-| [`antigravity-manager-bin`](https://aur.archlinux.org/packages/antigravity-manager-bin) | Arch Linux AUR | Arch Linux AUR package maintainer for Antigravity desktop developer tools |
-| [`jimha`](https://github.com/kuasha420/jimha) | Linux evdev / Python | Toddler-safe fullscreen interactive key-smash wonderland and Linux evdev input interceptor for child hardware isolation |
+| [`react-native-paper-phone-number-input`](https://www.npmjs.com/package/react-native-paper-phone-number-input) | npm | International phone number input with search modal, E.164 validation, and country flag picker for React Native Paper |
+| [`react-native-paper-toast`](https://www.npmjs.com/package/react-native-paper-toast) | npm | Imperative toast notifications engine, provider, and custom consumer hook |
+| [`react-native-paper-alerts`](https://www.npmjs.com/package/react-native-paper-alerts) | npm | Cross-platform imperative alert and confirm modal dialogs for iOS, Android, and Web |
+| [`mst-persistent-store`](https://www.npmjs.com/package/mst-persistent-store) | npm | Persistent MobX-State-Tree store provider and consumer hooks for React & React Native |
+| [`tamagui-mcp`](https://github.com/kuasha420/tamagui-mcp) | MCP Server | Model Context Protocol documentation and codebase server for Tamagui |
+| [`purrfect-download-manager`](https://github.com/sakibtamim/purrfect-download-manager) | Tauri / Next.js | Cross-platform desktop download manager powered by `aria2` and `yt-dlp` (collaborator) |
 
 ---
 
-### Technical Arsenal
+### Core Stack
 
 ```text
-Languages:     TypeScript, JavaScript (ESNext), Python, Rust, C/C++, PHP, Shell/Bash, SQL, QML
-Frontend:      React (18/19), Next.js (15/16 App Router, Server Components), Turborepo, tRPC, Tailwind CSS
-Mobile:        React Native, Expo, React Native Paper, React Navigation, Native Android Bridges
-Backend:       Node.js (Fastify, Express), Hexagonal Architecture, Transactional Outbox Pattern
-Data:          PostgreSQL, MySQL, Prisma ORM, Drizzle ORM, Redis (caching, leases), SQLite
-Infra/DevOps:  Arch Linux, Debian, Docker, GitHub Actions CI/CD, GCP, Linux Systems Administration
+Languages:     TypeScript, JavaScript, Python, Rust, C/C++, PHP, Shell, SQL, QML
+Web & Mobile:  React, Next.js, React Native, Expo, Svelte, Tauri, Tailwind CSS, Storybook
+Backend/Data:  Node.js, Fastify, tRPC, PostgreSQL, Prisma, Drizzle ORM, Redis, SQLite
+AI & Systems:  Agent execution harnesses, MCP servers, Arch Linux, KDE Plasma, PipeWire, Docker, GCP
 Spoken:        English (Professional working proficiency), Bengali (Native)
 ```
 
@@ -105,10 +93,10 @@ Spoken:        English (Professional working proficiency), Bengali (Native)
 
 ### The Horizon: ChickenTech
 
-> *"Building resilient systems today; on an eventual trajectory to free-range automated precision agriculture at **ChickenTech**."*
+> *"Building reliable systems today; on a long-term path toward free-range precision agriculture at **ChickenTech**."*
 
 ---
 
 <div align="center">
-  <sub>Arafat Zahan • Savar, Dhaka, Bangladesh</sub>
+  <sub>Arafat Zahan • Savar, Dhaka, Bangladesh (UTC+6) • Open to Remote Global</sub>
 </div>
